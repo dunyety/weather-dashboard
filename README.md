@@ -23,3 +23,6 @@ git push -u origin main
 ## Deploy (optional)
 
 Import the repo on vercel.com. No environment variables needed.
+
+##preview
+<img width="1332" height="704" alt="Screenshot (5142)" src="https://github.com/user-attachments/assets/75d10c79-249b-4424-a05e-8032431d0136" />
